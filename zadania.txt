@@ -1,0 +1,17 @@
+usuń białe płatki sniegu podczas grania
+przywróc ciemniejsze tło i przywróc zeby robilo takie wrazenie jakby tło poruszalo sie od gory do dolu
+przywróc flash nowego poziomu (zielony) , bardzo mi brakuje tego
+przywróc flash gdy się straci wszystkie serca , tez mi tego brakuje
+dodaj animacje łamanego serca gdy gracz uderzy w przeszkode i straci serce
+napraw liczenie czasu bo obecnie zle liczy np. 98sec gdy powinno byc 47.32sec , poprostu na koniec gry ma wyswietlic w tabeli czas z tego kwadrata czarnego
+napraw nagrody z koła bo np. zamiast 50 monet to daje 20 monet , dodaj do koła do wygrania opcje : 10 monet , 35 monet , 60 monet , 70 monet , 150 monet , emoji skin który daje 15% więcej monet gdy się nim gra - ma być opcją w sklepie dopiero po wylosowaniu , wygląd: gradient 3 odcieni złotych kolorów
+napraw liczenie osiągniec bo gdy jest zaliczone osiagniecie to zamiast 500/500 pokazuje 0/500 gdy przegralem z wynikiem 500 , oraz jak mam np. wynik 871 to w osiagnieciu ma pisac 871/1000 zamiast 0/1000
+lekko zredukuj częstopliwość wypadania monet na ekranie 
+lekko zwiększ częstopliwość wypadania power-up na ekranie
+napraw to że umiejetnosc zamrozenia nie pokazuje sie w grze
+dodaj skina który będzie miał umiejetnosc usuwania 4 przeszkody najbliższe co 13 sekund , koszt 2500 monet (kazda umiejetnosc powinna posiadac jak "destroyer" ikonke w prawym dolnym rogu i ładnie wyglądać)
+dodaj skina który będzie zwiększał ilość punktów o 50% koszt 3500 monet
+dodaj skina który będzie miał umiejetnosc zamrozenia czasu (gry) na sekunde co 9 sekund , (postac moze podczas zamrozenia poruszac sie) koszt 4500 monet
+dodaj skina który będzie miał umiejetność dodania na siebie tarczy na 0.8 sekundy co 11 sekund , koszt 5200 monet
+dodaj skina który będzie spowalniał prędkość gry o 25% , koszt 6500 monet
+dodaj jeszcze podczas gry spadające +1 serce co 6 sekund które po złapaniu daje +1 serce
